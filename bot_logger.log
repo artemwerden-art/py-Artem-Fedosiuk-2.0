@@ -1,0 +1,385 @@
+2026-03-07 20:05:44,977 - INFO - Start polling
+2026-03-07 20:05:45,046 - INFO - Run polling for bot @mrolikolik_bot id=8513292918 - 'olikbot'
+2026-03-07 20:05:49,102 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-07 20:05:49,102 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8513292918)
+2026-03-07 20:05:54,462 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-07 20:05:54,470 - WARNING - Sleep for 1.212309 seconds and try again... (tryings = 1, bot id = 8513292918)
+2026-03-07 20:06:00,582 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-07 20:06:00,582 - WARNING - Sleep for 1.677091 seconds and try again... (tryings = 2, bot id = 8513292918)
+2026-03-07 20:06:07,812 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-07 20:06:07,812 - WARNING - Sleep for 2.303887 seconds and try again... (tryings = 3, bot id = 8513292918)
+2026-03-07 20:06:13,447 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-07 20:06:13,447 - WARNING - Sleep for 3.119255 seconds and try again... (tryings = 4, bot id = 8513292918)
+2026-03-07 20:06:21,003 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-07 20:06:21,004 - WARNING - Sleep for 4.243177 seconds and try again... (tryings = 5, bot id = 8513292918)
+2026-03-07 20:06:30,232 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-07 20:06:30,232 - WARNING - Sleep for 5.024142 seconds and try again... (tryings = 6, bot id = 8513292918)
+2026-03-07 20:06:40,486 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-07 20:06:40,486 - WARNING - Sleep for 4.878575 seconds and try again... (tryings = 7, bot id = 8513292918)
+2026-03-07 20:06:50,545 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-07 20:06:50,545 - WARNING - Sleep for 5.135961 seconds and try again... (tryings = 8, bot id = 8513292918)
+2026-03-07 20:07:00,689 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-07 20:07:00,689 - WARNING - Sleep for 4.924844 seconds and try again... (tryings = 9, bot id = 8513292918)
+2026-03-07 20:07:10,672 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-07 20:07:10,672 - WARNING - Sleep for 5.260636 seconds and try again... (tryings = 10, bot id = 8513292918)
+2026-03-07 20:07:21,107 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-07 20:07:21,107 - WARNING - Sleep for 4.902800 seconds and try again... (tryings = 11, bot id = 8513292918)
+2026-03-07 20:07:31,073 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-07 20:07:31,073 - WARNING - Sleep for 5.043173 seconds and try again... (tryings = 12, bot id = 8513292918)
+2026-03-07 20:07:41,106 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-07 20:07:41,106 - WARNING - Sleep for 5.212549 seconds and try again... (tryings = 13, bot id = 8513292918)
+2026-03-07 20:07:51,395 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-07 20:07:51,396 - WARNING - Sleep for 4.917827 seconds and try again... (tryings = 14, bot id = 8513292918)
+2026-03-07 20:08:01,313 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-07 20:08:01,314 - WARNING - Sleep for 4.969227 seconds and try again... (tryings = 15, bot id = 8513292918)
+2026-03-07 20:08:11,518 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-07 20:08:11,519 - WARNING - Sleep for 5.139721 seconds and try again... (tryings = 16, bot id = 8513292918)
+2026-03-07 20:08:26,693 - INFO - Connection established (tryings = 17, bot id = 8513292918)
+2026-03-07 20:09:14,510 - INFO - Start polling
+2026-03-07 20:09:14,587 - INFO - Run polling for bot @mrolikolik_bot id=8513292918 - 'olikbot'
+2026-03-07 20:09:23,658 - INFO - Update id=791805836 is not handled. Duration 0 ms by bot id=8513292918
+2026-03-07 20:09:27,730 - INFO - Update id=791805837 is handled. Duration 94 ms by bot id=8513292918
+2026-03-07 20:09:30,302 - INFO - Update id=791805838 is handled. Duration 49 ms by bot id=8513292918
+2026-03-07 20:09:32,403 - INFO - Update id=791805839 is handled. Duration 55 ms by bot id=8513292918
+2026-03-07 20:09:33,529 - INFO - Update id=791805840 is not handled. Duration 0 ms by bot id=8513292918
+2026-03-07 20:09:35,368 - INFO - Update id=791805841 is not handled. Duration 0 ms by bot id=8513292918
+2026-03-07 20:09:35,541 - INFO - Update id=791805842 is not handled. Duration 0 ms by bot id=8513292918
+2026-03-07 20:09:35,930 - INFO - Update id=791805843 is not handled. Duration 0 ms by bot id=8513292918
+2026-03-07 20:09:36,149 - INFO - Update id=791805844 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-07 20:09:36,622 - INFO - Update id=791805845 is not handled. Duration 0 ms by bot id=8513292918
+2026-03-07 20:09:38,843 - INFO - Update id=791805846 is handled. Duration 63 ms by bot id=8513292918
+2026-03-07 20:09:39,686 - INFO - Update id=791805847 is handled. Duration 56 ms by bot id=8513292918
+2026-03-07 20:09:40,311 - INFO - Update id=791805848 is not handled. Duration 0 ms by bot id=8513292918
+2026-03-07 20:09:41,540 - INFO - Update id=791805849 is not handled. Duration 0 ms by bot id=8513292918
+2026-03-07 20:09:41,684 - INFO - Update id=791805850 is not handled. Duration 0 ms by bot id=8513292918
+2026-03-07 20:09:41,849 - INFO - Update id=791805851 is not handled. Duration 0 ms by bot id=8513292918
+2026-03-07 20:09:42,026 - INFO - Update id=791805852 is not handled. Duration 0 ms by bot id=8513292918
+2026-03-07 20:09:42,209 - INFO - Update id=791805853 is not handled. Duration 0 ms by bot id=8513292918
+2026-03-07 20:09:42,371 - INFO - Update id=791805854 is not handled. Duration 0 ms by bot id=8513292918
+2026-03-07 20:09:42,985 - INFO - Update id=791805855 is not handled. Duration 0 ms by bot id=8513292918
+2026-03-07 20:09:43,172 - INFO - Update id=791805856 is not handled. Duration 0 ms by bot id=8513292918
+2026-03-07 20:09:43,340 - INFO - Update id=791805857 is not handled. Duration 0 ms by bot id=8513292918
+2026-03-07 20:09:44,687 - INFO - Update id=791805858 is not handled. Duration 0 ms by bot id=8513292918
+2026-03-07 20:09:44,808 - INFO - Update id=791805859 is not handled. Duration 0 ms by bot id=8513292918
+2026-03-07 20:19:53,309 - INFO - Polling stopped
+2026-03-07 20:19:53,310 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-03-07 20:19:53,310 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8513292918)
+2026-03-07 20:19:53,571 - INFO - Polling stopped for bot @mrolikolik_bot id=8513292918 - 'olikbot'
+2026-03-07 21:05:27,595 - INFO - Start polling
+2026-03-07 21:05:27,677 - INFO - Run polling for bot @mrolikolik_bot id=8513292918 - 'olikbot'
+2026-03-07 21:06:01,062 - INFO - Update id=791805860 is handled. Duration 99 ms by bot id=8513292918
+2026-03-07 21:06:04,196 - INFO - Update id=791805861 is handled. Duration 274 ms by bot id=8513292918
+2026-03-07 21:06:05,506 - INFO - Update id=791805862 is handled. Duration 115 ms by bot id=8513292918
+2026-03-07 21:06:08,823 - INFO - Update id=791805863 is handled. Duration 113 ms by bot id=8513292918
+2026-03-07 21:06:14,257 - INFO - Update id=791805864 is handled. Duration 101 ms by bot id=8513292918
+2026-03-07 21:06:18,666 - INFO - Update id=791805865 is handled. Duration 123 ms by bot id=8513292918
+2026-03-07 21:06:20,090 - INFO - Update id=791805866 is handled. Duration 44 ms by bot id=8513292918
+2026-03-07 21:06:22,301 - INFO - Update id=791805867 is handled. Duration 54 ms by bot id=8513292918
+2026-03-07 21:06:24,046 - INFO - Update id=791805868 is handled. Duration 57 ms by bot id=8513292918
+2026-03-07 21:06:25,801 - INFO - Update id=791805869 is not handled. Duration 0 ms by bot id=8513292918
+2026-03-07 21:06:27,867 - INFO - Update id=791805870 is not handled. Duration 0 ms by bot id=8513292918
+2026-03-07 21:06:28,038 - INFO - Update id=791805871 is not handled. Duration 0 ms by bot id=8513292918
+2026-03-07 21:09:04,238 - INFO - Update id=791805872 is not handled. Duration 0 ms by bot id=8513292918
+2026-03-07 21:09:04,430 - INFO - Update id=791805873 is not handled. Duration 0 ms by bot id=8513292918
+2026-03-07 21:09:04,500 - INFO - Update id=791805874 is not handled. Duration 0 ms by bot id=8513292918
+2026-03-07 21:09:04,652 - INFO - Update id=791805875 is not handled. Duration 0 ms by bot id=8513292918
+2026-03-07 21:11:51,561 - INFO - Update id=791805876 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-07 21:11:55,063 - INFO - Update id=791805877 is handled. Duration 55 ms by bot id=8513292918
+2026-03-07 21:12:07,018 - INFO - Update id=791805878 is handled. Duration 109 ms by bot id=8513292918
+2026-03-07 21:12:14,397 - INFO - Update id=791805879 is handled. Duration 99 ms by bot id=8513292918
+2026-03-07 21:12:29,653 - INFO - Update id=791805880 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-07 21:12:32,289 - INFO - Update id=791805881 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-07 21:12:35,163 - INFO - Update id=791805882 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-07 21:12:36,012 - INFO - Update id=791805883 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-07 21:12:36,722 - INFO - Update id=791805884 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-07 21:14:31,274 - INFO - Start polling
+2026-03-07 21:14:31,361 - INFO - Run polling for bot @mrolikolik_bot id=8513292918 - 'olikbot'
+2026-03-07 21:14:31,484 - INFO - Update id=791805885 is handled. Duration 95 ms by bot id=8513292918
+2026-03-07 21:14:31,506 - INFO - Update id=791805887 is handled. Duration 112 ms by bot id=8513292918
+2026-03-07 21:14:31,522 - INFO - Update id=791805888 is handled. Duration 127 ms by bot id=8513292918
+2026-03-07 21:14:31,569 - INFO - Update id=791805886 is handled. Duration 178 ms by bot id=8513292918
+2026-03-07 21:14:47,898 - INFO - Update id=791805889 is handled. Duration 49 ms by bot id=8513292918
+2026-03-07 21:14:59,670 - INFO - Update id=791805890 is handled. Duration 113 ms by bot id=8513292918
+2026-03-07 21:15:05,505 - INFO - Update id=791805891 is handled. Duration 153 ms by bot id=8513292918
+2026-03-07 21:15:09,528 - INFO - Update id=791805892 is handled. Duration 58 ms by bot id=8513292918
+2026-03-07 21:15:10,697 - INFO - Update id=791805893 is handled. Duration 53 ms by bot id=8513292918
+2026-03-07 21:15:14,486 - INFO - Update id=791805894 is handled. Duration 49 ms by bot id=8513292918
+2026-03-07 21:15:16,466 - INFO - Update id=791805895 is handled. Duration 123 ms by bot id=8513292918
+2026-03-07 21:15:18,182 - INFO - Update id=791805896 is handled. Duration 60 ms by bot id=8513292918
+2026-03-07 21:15:20,969 - INFO - Update id=791805897 is handled. Duration 124 ms by bot id=8513292918
+2026-03-07 21:15:26,776 - INFO - Update id=791805898 is handled. Duration 56 ms by bot id=8513292918
+2026-03-07 21:15:33,053 - INFO - Update id=791805899 is handled. Duration 192 ms by bot id=8513292918
+2026-03-07 21:15:39,446 - INFO - Update id=791805900 is handled. Duration 135 ms by bot id=8513292918
+2026-03-07 21:17:43,895 - INFO - Start polling
+2026-03-07 21:17:44,011 - INFO - Run polling for bot @mrolikolik_bot id=8513292918 - 'olikbot'
+2026-03-07 21:17:51,606 - INFO - Update id=791805901 is handled. Duration 205 ms by bot id=8513292918
+2026-03-07 21:18:00,612 - INFO - Update id=791805902 is handled. Duration 64 ms by bot id=8513292918
+2026-03-07 21:18:04,399 - INFO - Update id=791805903 is handled. Duration 81 ms by bot id=8513292918
+2026-03-07 21:18:07,063 - INFO - Update id=791805904 is handled. Duration 102 ms by bot id=8513292918
+2026-03-07 21:18:15,320 - INFO - Update id=791805905 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-07 21:18:16,405 - INFO - Update id=791805906 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-07 21:18:20,894 - INFO - Update id=791805907 is handled. Duration 102 ms by bot id=8513292918
+2026-03-07 21:18:23,243 - INFO - Update id=791805908 is handled. Duration 99 ms by bot id=8513292918
+2026-03-07 21:18:27,749 - INFO - Update id=791805909 is handled. Duration 189 ms by bot id=8513292918
+2026-03-07 21:18:39,511 - INFO - Update id=791805910 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-07 21:35:01,340 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-07 21:35:01,454 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8513292918)
+2026-03-07 21:35:02,500 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [The network location cannot be reached. For information about network troubleshooting, see Windows Help]
+2026-03-07 21:35:02,501 - WARNING - Sleep for 1.422027 seconds and try again... (tryings = 1, bot id = 8513292918)
+2026-03-07 21:35:03,935 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [The network location cannot be reached. For information about network troubleshooting, see Windows Help]
+2026-03-07 21:35:03,935 - WARNING - Sleep for 1.940619 seconds and try again... (tryings = 2, bot id = 8513292918)
+2026-03-07 21:35:05,880 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [The network location cannot be reached. For information about network troubleshooting, see Windows Help]
+2026-03-07 21:35:05,881 - WARNING - Sleep for 2.633211 seconds and try again... (tryings = 3, bot id = 8513292918)
+2026-03-08 08:08:47,474 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-03-08 08:08:47,475 - WARNING - Sleep for 3.569880 seconds and try again... (tryings = 4, bot id = 8513292918)
+2026-03-08 09:43:27,811 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-03-08 09:43:27,812 - WARNING - Sleep for 4.526338 seconds and try again... (tryings = 5, bot id = 8513292918)
+2026-03-08 09:43:42,426 - INFO - Connection established (tryings = 6, bot id = 8513292918)
+2026-03-08 09:47:13,975 - INFO - Update id=791805911 is handled. Duration 105 ms by bot id=8513292918
+2026-03-08 09:47:16,023 - INFO - Update id=791805912 is handled. Duration 95 ms by bot id=8513292918
+2026-03-08 09:47:17,968 - INFO - Update id=791805913 is handled. Duration 96 ms by bot id=8513292918
+2026-03-08 09:47:20,573 - INFO - Update id=791805914 is handled. Duration 43 ms by bot id=8513292918
+2026-03-08 09:47:21,302 - INFO - Update id=791805915 is handled. Duration 58 ms by bot id=8513292918
+2026-03-08 09:47:22,883 - INFO - Update id=791805916 is handled. Duration 97 ms by bot id=8513292918
+2026-03-08 09:47:24,282 - INFO - Update id=791805917 is handled. Duration 48 ms by bot id=8513292918
+2026-03-08 09:47:25,340 - INFO - Update id=791805918 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:47:27,188 - INFO - Update id=791805919 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:47:27,391 - INFO - Update id=791805920 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:47:27,596 - INFO - Update id=791805921 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:47:31,194 - INFO - Update id=791805922 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:47:31,259 - INFO - Update id=791805923 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:47:33,073 - INFO - Update id=791805924 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:47:33,229 - INFO - Update id=791805925 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:47:33,414 - INFO - Update id=791805926 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:47:36,835 - INFO - Update id=791805927 is handled. Duration 62 ms by bot id=8513292918
+2026-03-08 09:47:39,019 - INFO - Update id=791805928 is handled. Duration 52 ms by bot id=8513292918
+2026-03-08 09:47:40,188 - INFO - Update id=791805929 is handled. Duration 144 ms by bot id=8513292918
+2026-03-08 09:47:41,250 - INFO - Update id=791805930 is handled. Duration 154 ms by bot id=8513292918
+2026-03-08 09:47:46,438 - INFO - Update id=791805931 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:47:47,423 - INFO - Update id=791805932 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:47:47,676 - INFO - Update id=791805933 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:47:47,877 - INFO - Update id=791805934 is not handled. Duration 2 ms by bot id=8513292918
+2026-03-08 09:47:48,076 - INFO - Update id=791805935 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:47:48,438 - INFO - Update id=791805936 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:47:48,795 - INFO - Update id=791805937 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:47:48,994 - INFO - Update id=791805938 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:47:49,508 - INFO - Update id=791805939 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:47:51,358 - INFO - Update id=791805940 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:47:51,473 - INFO - Update id=791805941 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:47:58,215 - INFO - Update id=791805942 is handled. Duration 104 ms by bot id=8513292918
+2026-03-08 09:48:05,175 - INFO - Update id=791805943 is handled. Duration 101 ms by bot id=8513292918
+2026-03-08 09:48:06,116 - INFO - Update id=791805944 is handled. Duration 157 ms by bot id=8513292918
+2026-03-08 09:48:06,456 - INFO - Update id=791805945 is handled. Duration 50 ms by bot id=8513292918
+2026-03-08 09:48:08,702 - INFO - Update id=791805946 is handled. Duration 66 ms by bot id=8513292918
+2026-03-08 09:48:10,861 - INFO - Update id=791805947 is handled. Duration 154 ms by bot id=8513292918
+2026-03-08 09:48:11,627 - INFO - Update id=791805948 is handled. Duration 101 ms by bot id=8513292918
+2026-03-08 09:48:12,184 - INFO - Update id=791805949 is handled. Duration 42 ms by bot id=8513292918
+2026-03-08 09:48:12,861 - INFO - Update id=791805950 is handled. Duration 126 ms by bot id=8513292918
+2026-03-08 09:48:13,526 - INFO - Update id=791805951 is handled. Duration 55 ms by bot id=8513292918
+2026-03-08 09:48:13,937 - INFO - Update id=791805952 is handled. Duration 50 ms by bot id=8513292918
+2026-03-08 09:48:16,849 - INFO - Update id=791805953 is handled. Duration 103 ms by bot id=8513292918
+2026-03-08 09:48:17,979 - INFO - Update id=791805954 is handled. Duration 196 ms by bot id=8513292918
+2026-03-08 09:48:18,957 - INFO - Update id=791805955 is handled. Duration 160 ms by bot id=8513292918
+2026-03-08 09:48:19,782 - INFO - Update id=791805956 is handled. Duration 60 ms by bot id=8513292918
+2026-03-08 09:48:22,484 - INFO - Update id=791805957 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:48:22,697 - INFO - Update id=791805958 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:53:29,890 - INFO - Start polling
+2026-03-08 09:53:30,035 - INFO - Run polling for bot @mrolikolik_bot id=8513292918 - 'olikbot'
+2026-03-08 09:53:47,605 - INFO - Update id=791805959 is handled. Duration 95 ms by bot id=8513292918
+2026-03-08 09:53:50,686 - INFO - Update id=791805960 is handled. Duration 77 ms by bot id=8513292918
+2026-03-08 09:53:51,905 - INFO - Update id=791805961 is handled. Duration 123 ms by bot id=8513292918
+2026-03-08 09:53:53,092 - INFO - Update id=791805962 is handled. Duration 158 ms by bot id=8513292918
+2026-03-08 09:53:54,161 - INFO - Update id=791805963 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:53:55,483 - INFO - Update id=791805964 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:53:55,701 - INFO - Update id=791805965 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:53:55,768 - INFO - Update id=791805966 is not handled. Duration 2 ms by bot id=8513292918
+2026-03-08 09:53:56,007 - INFO - Update id=791805967 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:53:56,121 - INFO - Update id=791805968 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:53:56,311 - INFO - Update id=791805969 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:53:56,515 - INFO - Update id=791805970 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:53:56,627 - INFO - Update id=791805971 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:53:56,890 - INFO - Update id=791805972 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:53:57,024 - INFO - Update id=791805973 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:53:57,331 - INFO - Update id=791805974 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:53:58,241 - INFO - Update id=791805975 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:53:58,358 - INFO - Update id=791805976 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:55:07,756 - INFO - Polling stopped
+2026-03-08 09:55:07,758 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-03-08 09:55:07,758 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8513292918)
+2026-03-08 09:55:08,027 - INFO - Polling stopped for bot @mrolikolik_bot id=8513292918 - 'olikbot'
+2026-03-08 09:55:18,586 - INFO - Start polling
+2026-03-08 09:55:18,660 - INFO - Run polling for bot @mrolikolik_bot id=8513292918 - 'olikbot'
+2026-03-08 09:55:23,161 - INFO - Update id=791805977 is not handled. Duration 2 ms by bot id=8513292918
+2026-03-08 09:55:24,688 - INFO - Update id=791805978 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:55:29,241 - INFO - Update id=791805979 is handled. Duration 150 ms by bot id=8513292918
+2026-03-08 09:55:31,596 - INFO - Update id=791805980 is handled. Duration 51 ms by bot id=8513292918
+2026-03-08 09:55:32,463 - INFO - Update id=791805981 is handled. Duration 133 ms by bot id=8513292918
+2026-03-08 09:55:33,204 - INFO - Update id=791805982 is handled. Duration 125 ms by bot id=8513292918
+2026-03-08 09:55:35,025 - INFO - Update id=791805983 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:55:37,145 - INFO - Update id=791805984 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:55:37,278 - INFO - Update id=791805985 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 09:55:37,894 - INFO - Update id=791805986 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 10:08:28,670 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] The network connection was aborted by the local system
+2026-03-08 10:08:28,671 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8513292918)
+2026-03-08 10:08:39,733 - INFO - Connection established (tryings = 1, bot id = 8513292918)
+2026-03-08 10:09:28,573 - INFO - Start polling
+2026-03-08 10:09:28,773 - INFO - Run polling for bot @mrolikolik_bot id=8513292918 - 'olikbot'
+2026-03-08 10:16:36,142 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-08 10:16:36,157 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8513292918)
+2026-03-08 10:16:47,262 - INFO - Connection established (tryings = 1, bot id = 8513292918)
+2026-03-08 10:23:56,727 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-08 10:23:56,752 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8513292918)
+2026-03-08 10:24:07,884 - INFO - Connection established (tryings = 1, bot id = 8513292918)
+2026-03-08 10:29:30,949 - INFO - Update id=791805987 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 10:29:32,396 - INFO - Update id=791805988 is handled. Duration 97 ms by bot id=8513292918
+2026-03-08 10:29:35,942 - INFO - Update id=791805989 is handled. Duration 45 ms by bot id=8513292918
+2026-03-08 10:29:36,643 - INFO - Update id=791805990 is handled. Duration 51 ms by bot id=8513292918
+2026-03-08 10:29:37,271 - INFO - Update id=791805991 is handled. Duration 50 ms by bot id=8513292918
+2026-03-08 10:29:39,217 - INFO - Update id=791805992 is handled. Duration 60 ms by bot id=8513292918
+2026-03-08 10:29:48,374 - INFO - Update id=791805993 is handled. Duration 95 ms by bot id=8513292918
+2026-03-08 10:29:49,135 - INFO - Update id=791805994 is handled. Duration 49 ms by bot id=8513292918
+2026-03-08 10:29:49,651 - INFO - Update id=791805995 is handled. Duration 44 ms by bot id=8513292918
+2026-03-08 10:29:51,746 - INFO - Update id=791805996 is handled. Duration 122 ms by bot id=8513292918
+2026-03-08 10:29:52,627 - INFO - Update id=791805997 is handled. Duration 52 ms by bot id=8513292918
+2026-03-08 10:30:02,396 - INFO - Update id=791805998 is handled. Duration 97 ms by bot id=8513292918
+2026-03-08 10:30:10,177 - INFO - Update id=791805999 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 10:30:10,797 - INFO - Update id=791806000 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 10:30:11,820 - INFO - Update id=791806001 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 10:30:12,025 - INFO - Update id=791806002 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 10:30:12,334 - INFO - Update id=791806003 is not handled. Duration 3 ms by bot id=8513292918
+2026-03-08 10:30:12,816 - INFO - Update id=791806004 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 10:30:20,069 - INFO - Update id=791806005 is handled. Duration 58 ms by bot id=8513292918
+2026-03-08 10:47:16,520 - INFO - Update id=791806006 is handled. Duration 253 ms by bot id=8513292918
+2026-03-08 10:47:18,734 - INFO - Update id=791806007 is handled. Duration 144 ms by bot id=8513292918
+2026-03-08 10:47:19,844 - INFO - Update id=791806008 is handled. Duration 82 ms by bot id=8513292918
+2026-03-08 10:47:20,586 - INFO - Update id=791806009 is handled. Duration 44 ms by bot id=8513292918
+2026-03-08 10:47:24,121 - INFO - Update id=791806010 is handled. Duration 127 ms by bot id=8513292918
+2026-03-08 10:52:00,073 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] The network connection was aborted by the local system
+2026-03-08 10:52:00,090 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8513292918)
+2026-03-08 10:52:11,262 - INFO - Connection established (tryings = 1, bot id = 8513292918)
+2026-03-08 10:54:49,056 - INFO - Update id=791806011 is handled. Duration 402 ms by bot id=8513292918
+2026-03-08 10:54:50,284 - INFO - Update id=791806012 is handled. Duration 206 ms by bot id=8513292918
+2026-03-08 10:54:51,414 - INFO - Update id=791806013 is handled. Duration 71 ms by bot id=8513292918
+2026-03-08 10:54:52,022 - INFO - Update id=791806014 is handled. Duration 129 ms by bot id=8513292918
+2026-03-08 10:54:53,251 - INFO - Update id=791806015 is handled. Duration 150 ms by bot id=8513292918
+2026-03-08 10:54:54,164 - INFO - Update id=791806016 is handled. Duration 195 ms by bot id=8513292918
+2026-03-08 10:54:55,095 - INFO - Update id=791806017 is handled. Duration 97 ms by bot id=8513292918
+2026-03-08 10:54:56,524 - INFO - Update id=791806018 is handled. Duration 73 ms by bot id=8513292918
+2026-03-08 10:54:57,307 - INFO - Update id=791806019 is handled. Duration 60 ms by bot id=8513292918
+2026-03-08 10:54:58,679 - INFO - Update id=791806020 is handled. Duration 101 ms by bot id=8513292918
+2026-03-08 10:54:59,607 - INFO - Update id=791806021 is handled. Duration 107 ms by bot id=8513292918
+2026-03-08 10:55:05,273 - INFO - Update id=791806022 is handled. Duration 42 ms by bot id=8513292918
+2026-03-08 11:15:34,773 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-08 11:15:34,792 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8513292918)
+2026-03-08 11:15:45,925 - INFO - Connection established (tryings = 1, bot id = 8513292918)
+2026-03-08 11:26:21,944 - INFO - Update id=791806023 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 11:26:25,418 - INFO - Update id=791806024 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 11:26:25,534 - INFO - Update id=791806025 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 11:26:26,430 - INFO - Update id=791806026 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 11:26:27,674 - INFO - Update id=791806027 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 11:26:28,189 - INFO - Update id=791806028 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 11:26:32,784 - INFO - Update id=791806029 is handled. Duration 120 ms by bot id=8513292918
+2026-03-08 11:27:52,832 - INFO - Update id=791806030 is handled. Duration 78 ms by bot id=8513292918
+2026-03-08 11:27:53,648 - INFO - Update id=791806031 is handled. Duration 61 ms by bot id=8513292918
+2026-03-08 11:27:54,504 - INFO - Update id=791806032 is handled. Duration 109 ms by bot id=8513292918
+2026-03-08 11:27:56,250 - INFO - Update id=791806033 is handled. Duration 102 ms by bot id=8513292918
+2026-03-08 11:29:14,685 - INFO - Update id=791806034 is handled. Duration 222 ms by bot id=8513292918
+2026-03-08 11:29:15,761 - INFO - Update id=791806035 is handled. Duration 49 ms by bot id=8513292918
+2026-03-08 11:29:16,394 - INFO - Update id=791806036 is handled. Duration 68 ms by bot id=8513292918
+2026-03-08 11:29:20,500 - INFO - Update id=791806037 is handled. Duration 47 ms by bot id=8513292918
+2026-03-08 11:35:04,445 - INFO - Update id=791806038 is handled. Duration 59 ms by bot id=8513292918
+2026-03-08 11:35:05,613 - INFO - Update id=791806039 is handled. Duration 63 ms by bot id=8513292918
+2026-03-08 11:35:06,636 - INFO - Update id=791806040 is handled. Duration 252 ms by bot id=8513292918
+2026-03-08 11:35:08,146 - INFO - Update id=791806041 is handled. Duration 82 ms by bot id=8513292918
+2026-03-08 11:55:02,114 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-08 11:55:02,123 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8513292918)
+2026-03-08 11:55:13,194 - INFO - Connection established (tryings = 1, bot id = 8513292918)
+2026-03-08 11:59:35,619 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-08 11:59:35,630 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8513292918)
+2026-03-08 11:59:46,697 - INFO - Connection established (tryings = 1, bot id = 8513292918)
+2026-03-08 18:19:18,494 - INFO - Start polling
+2026-03-08 18:19:18,684 - INFO - Run polling for bot @mrolikolik_bot id=8513292918 - 'Cars profi'
+2026-03-08 18:19:51,142 - INFO - Update id=791806042 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 18:19:59,698 - INFO - Update id=791806043 is not handled. Duration 0 ms by bot id=8513292918
+2026-03-08 18:20:05,362 - INFO - Update id=791806044 is handled. Duration 122 ms by bot id=8513292918
+2026-03-08 18:20:07,131 - INFO - Update id=791806045 is handled. Duration 155 ms by bot id=8513292918
+2026-03-08 18:20:08,397 - INFO - Update id=791806046 is handled. Duration 148 ms by bot id=8513292918
+2026-03-08 18:20:12,598 - INFO - Update id=791806047 is handled. Duration 80 ms by bot id=8513292918
+2026-03-08 18:20:14,903 - INFO - Update id=791806048 is handled. Duration 214 ms by bot id=8513292918
+2026-03-08 18:20:16,083 - INFO - Update id=791806049 is handled. Duration 42 ms by bot id=8513292918
+2026-03-08 18:20:17,152 - INFO - Update id=791806050 is handled. Duration 90 ms by bot id=8513292918
+2026-03-08 18:20:18,885 - INFO - Update id=791806051 is handled. Duration 248 ms by bot id=8513292918
+2026-03-08 18:20:20,253 - INFO - Update id=791806052 is handled. Duration 50 ms by bot id=8513292918
+2026-03-08 18:20:22,030 - INFO - Update id=791806053 is handled. Duration 160 ms by bot id=8513292918
+2026-03-08 18:35:58,183 - INFO - Start polling
+2026-03-08 18:35:58,296 - INFO - Run polling for bot @mrolikolik_bot id=8513292918 - 'Cars profi'
+2026-03-08 18:36:50,167 - INFO - Update id=791806054 is handled. Duration 115 ms by bot id=8513292918
+2026-03-08 18:36:58,270 - INFO - Update id=791806055 is handled. Duration 41 ms by bot id=8513292918
+2026-03-08 18:36:59,242 - INFO - Update id=791806056 is handled. Duration 46 ms by bot id=8513292918
+2026-03-08 18:37:00,371 - INFO - Update id=791806057 is handled. Duration 49 ms by bot id=8513292918
+2026-03-08 18:37:01,529 - INFO - Update id=791806058 is handled. Duration 98 ms by bot id=8513292918
+2026-03-08 18:38:06,447 - INFO - Update id=791806059 is handled. Duration 90 ms by bot id=8513292918
+2026-03-08 18:38:18,316 - INFO - Update id=791806060 is handled. Duration 79 ms by bot id=8513292918
+2026-03-08 18:56:20,480 - INFO - Start polling
+2026-03-08 18:56:20,633 - INFO - Run polling for bot @mrolikolik_bot id=8513292918 - 'Cars profi'
+2026-03-08 18:56:46,876 - INFO - Update id=791806061 is handled. Duration 213 ms by bot id=8513292918
+2026-03-08 18:56:49,430 - INFO - Update id=791806062 is handled. Duration 100 ms by bot id=8513292918
+2026-03-08 18:56:51,883 - INFO - Update id=791806063 is handled. Duration 161 ms by bot id=8513292918
+2026-03-08 18:56:52,965 - INFO - Update id=791806064 is handled. Duration 95 ms by bot id=8513292918
+2026-03-08 18:56:54,600 - INFO - Update id=791806065 is handled. Duration 146 ms by bot id=8513292918
+2026-03-08 20:56:56,654 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-08 20:56:56,842 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8513292918)
+2026-03-08 20:56:58,181 - INFO - Connection established (tryings = 1, bot id = 8513292918)
+2026-03-08 20:56:58,558 - INFO - Update id=791806066 is handled. Duration 374 ms by bot id=8513292918
+2026-03-08 20:57:11,568 - INFO - Start polling
+2026-03-08 20:57:11,652 - INFO - Run polling for bot @mrolikolik_bot id=8513292918 - 'Cars profi'
+2026-03-08 20:57:43,252 - INFO - Update id=791806067 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 20:57:45,299 - INFO - Update id=791806068 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 20:57:46,579 - INFO - Update id=791806069 is handled. Duration 97 ms by bot id=8513292918
+2026-03-08 20:57:48,618 - INFO - Update id=791806070 is handled. Duration 39 ms by bot id=8513292918
+2026-03-08 20:57:51,649 - INFO - Update id=791806071 is handled. Duration 79 ms by bot id=8513292918
+2026-03-08 20:57:52,836 - INFO - Update id=791806072 is handled. Duration 65 ms by bot id=8513292918
+2026-03-08 20:57:59,151 - INFO - Update id=791806073 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 20:58:01,756 - INFO - Update id=791806074 is handled. Duration 63 ms by bot id=8513292918
+2026-03-08 20:58:03,601 - INFO - Update id=791806075 is handled. Duration 72 ms by bot id=8513292918
+2026-03-08 20:58:07,740 - INFO - Update id=791806076 is handled. Duration 122 ms by bot id=8513292918
+2026-03-08 20:58:13,494 - INFO - Update id=791806077 is not handled. Duration 1 ms by bot id=8513292918
+2026-03-08 20:58:27,535 - INFO - Update id=791806078 is handled. Duration 50 ms by bot id=8513292918
+2026-03-09 03:43:18,111 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-09 03:43:18,175 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8513292918)
+2026-03-09 16:17:05,734 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-09 16:17:05,892 - WARNING - Sleep for 1.507766 seconds and try again... (tryings = 1, bot id = 8513292918)
+2026-03-09 16:17:17,583 - INFO - Connection established (tryings = 2, bot id = 8513292918)
+2026-03-09 16:24:41,364 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-09 16:24:41,490 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8513292918)
+2026-03-09 16:24:52,573 - INFO - Connection established (tryings = 1, bot id = 8513292918)
+2026-03-09 18:51:48,991 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-09 18:51:49,790 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8513292918)
+2026-03-09 18:52:01,451 - INFO - Connection established (tryings = 1, bot id = 8513292918)
+2026-03-09 20:33:29,502 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-09 20:33:29,542 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8513292918)
+2026-03-09 20:33:41,459 - INFO - Connection established (tryings = 1, bot id = 8513292918)
+2026-03-10 17:14:35,184 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-10 17:14:35,219 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8513292918)
+2026-03-10 17:14:46,756 - INFO - Connection established (tryings = 1, bot id = 8513292918)
+2026-03-10 18:01:36,198 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-10 18:01:36,388 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8513292918)
+2026-03-10 18:01:48,236 - INFO - Connection established (tryings = 1, bot id = 8513292918)
+2026-03-10 18:25:59,766 - INFO - Update id=791806079 is handled. Duration 218 ms by bot id=8513292918
+2026-03-10 18:26:02,665 - INFO - Update id=791806080 is handled. Duration 45 ms by bot id=8513292918
+2026-03-10 18:26:04,292 - INFO - Update id=791806081 is handled. Duration 44 ms by bot id=8513292918
+2026-03-10 22:12:37,186 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-10 22:12:37,228 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8513292918)
+2026-03-10 22:12:50,887 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] The network connection was aborted by the local system
+2026-03-10 22:12:50,948 - WARNING - Sleep for 1.364001 seconds and try again... (tryings = 1, bot id = 8513292918)
+2026-03-11 03:14:57,867 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-03-11 03:14:57,889 - WARNING - Sleep for 1.803056 seconds and try again... (tryings = 2, bot id = 8513292918)
+2026-03-11 03:14:59,725 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-03-11 03:14:59,726 - WARNING - Sleep for 2.265698 seconds and try again... (tryings = 3, bot id = 8513292918)
+2026-03-11 03:15:02,001 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-03-11 03:15:02,002 - WARNING - Sleep for 3.026134 seconds and try again... (tryings = 4, bot id = 8513292918)
+2026-03-11 09:29:45,920 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-03-11 09:29:45,920 - WARNING - Sleep for 3.894457 seconds and try again... (tryings = 5, bot id = 8513292918)
+2026-03-14 18:32:27,325 - INFO - Start polling
+2026-03-14 18:32:27,516 - INFO - Run polling for bot @mrolikolik_bot id=8513292918 - 'Cars profi'
+2026-03-14 18:32:27,557 - INFO - Update id=791806082 is not handled. Duration 1 ms by bot id=8513292918

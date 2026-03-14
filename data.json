@@ -1,0 +1,92 @@
+[
+  {
+    "brand": "Toyota",
+    "model": "Camry",
+    "type": "Седан",
+    "price": 30000
+  },
+  {
+    "brand": "Honda",
+    "model": "Accord",
+    "type": "Седан",
+    "price": 28000
+  },
+  {
+    "brand": "Audi",
+    "model": "A6",
+    "type": "Седан",
+    "price": 45000
+  },
+  {
+    "brand": "Toyota",
+    "model": "Land Cruiser",
+    "type": "Позашляховик",
+    "price": 85000
+  },
+  {
+    "brand": "BMW",
+    "model": "X5",
+    "type": "Позашляховик",
+    "price": 70000
+  },
+  {
+    "brand": "Mercedes",
+    "model": "GLE",
+    "type": "Позашляховик",
+    "price": 75000
+  },
+  {
+    "brand": "BMW",
+    "model": "M4",
+    "type": "Купе",
+    "price": 78000
+  },
+  {
+    "brand": "Audi",
+    "model": "TT",
+    "type": "Купе",
+    "price": 50000
+  },
+  {
+    "brand": "Toyota",
+    "model": "Supra",
+    "type": "Купе",
+    "price": 52000
+  },
+  {
+    "brand": "Ford",
+    "model": "F150",
+    "type": "Пікап",
+    "price": 55000
+  },
+  {
+    "brand": "Toyota",
+    "model": "Hilux",
+    "type": "Пікап",
+    "price": 42000
+  },
+  {
+    "brand": "Dodge",
+    "model": "RAM 1500",
+    "type": "Пікап",
+    "price": 60000
+  },
+  {
+    "brand": "Volvo",
+    "model": "FH16",
+    "type": "Вантажівка",
+    "price": 120000
+  },
+  {
+    "brand": "Scania",
+    "model": "R500",
+    "type": "Вантажівка",
+    "price": 115000
+  },
+  {
+    "brand": "MAN",
+    "model": "TGX",
+    "type": "Вантажівка",
+    "price": 110000
+  }
+]
